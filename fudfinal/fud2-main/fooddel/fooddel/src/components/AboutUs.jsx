@@ -359,23 +359,11 @@ const AboutUs = () => {
         </Typography>
 
         {/* Contact CTA */}
-        <Box sx={{ mt: 6, textAlign: "center" }}>
-          <Typography
-            variant="h6"
-            sx={{ fontWeight: "bold", color: "#1976d2", mb: 1 }}
-          >
-            📧 Get in Touch
-          </Typography>
-          <Typography sx={{ fontSize: "1.1rem" }}>
-            Have questions? Reach us at{" "}
-            <a href="mailto:support@foodieexpress.com">
-              support@foodieexpress.com
-            </a>
-          </Typography>
-        </Box>
+        
       </Paper>
     </Box>
   );
 };
 
 export default AboutUs;
+
